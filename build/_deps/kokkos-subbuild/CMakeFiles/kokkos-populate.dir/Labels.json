@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/CMakeFiles/kokkos-populate"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/CMakeFiles/kokkos-populate.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/CMakeFiles/kokkos-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-build.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-download.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-install.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-test.rule"
+		},
+		{
+			"file" : "/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"kokkos-populate"
+		],
+		"name" : "kokkos-populate"
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Kokkos Demo",
+			"type": "shell",
+			"command": "./build.sh",
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run Kokkos Demo",
+			"type": "shell",
+			"command": "cd build && ./matrix_mult_demo",
+			"isBackground": false,
+			"group": "test"
+		}
+	]
+}

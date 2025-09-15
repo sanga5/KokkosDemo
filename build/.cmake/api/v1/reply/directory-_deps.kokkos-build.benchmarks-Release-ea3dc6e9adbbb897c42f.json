@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/kokkos-build/benchmarks",
+		"source" : "build/_deps/kokkos-src/benchmarks"
+	}
+}

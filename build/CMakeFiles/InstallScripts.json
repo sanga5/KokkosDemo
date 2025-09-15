@@ -1,0 +1,18 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/samuelnance/Documents/Kokkos/build/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/core/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/core/src/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/containers/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/containers/src/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/algorithms/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/algorithms/src/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/simd/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/simd/src/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/example/cmake_install.cmake",
+		"/Users/samuelnance/Documents/Kokkos/build/_deps/kokkos-build/benchmarks/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
